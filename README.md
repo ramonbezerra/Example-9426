@@ -2,4 +2,4 @@
 
 Projeto de Exemplo para Minicurso do GitHub.
 
-Descrição adicional em construção.
+Descrição adicional em construção. Aguarde!
